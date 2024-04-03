@@ -1,10 +1,12 @@
 Welcome to the DeploymentOrderTool wiki!
 
-# Feature Layer Detailed Instructions
-
 # Web Map Detailed Instructions
+Here is the web map item https://fema.maps.arcgis.com/home/item.html?id=19335004a3f64fa7872a0809eeb76c3e&sublayer=0
+Within this item you can see the feature layers added to the map.
 
 # Web App Detailed Instructions
+Here is the web mapping application item in builder mode. This is where you make changes to the configuration of the application. https://experience.arcgis.com/builder/?id=9c74a78957d24994af8536ce1015f197
+
 ## Table Widget
 ![image](https://github.com/pjdohertygis/DeploymentOrderTool/assets/4256979/ad688fee-d054-4fe3-9a2d-0c09fdf5ea13)
 
