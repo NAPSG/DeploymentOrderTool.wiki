@@ -30,7 +30,7 @@ Here is the web mapping application item in builder mode. This is where you make
 
 ![image](https://github.com/pjdohertygis/DeploymentOrderTool/assets/121051642/fd1d8af6-19cd-4411-a3fc-72924276df5c)
 
-5. Under **Configure fields**, select "Customize". Then under **Select fields for initial display**, choose Task Force, Miles, Minutes, IST Cashe/HEPP, and grid_id (5 fields in total).
+5. Under **Configure fields**, select "Customize". Then under **Select fields for initial display**, choose _Task Force_, _Miles_, _Minutes_, _IST Cashe/HEPP_, and _grid_id_ (5 fields in total).
 
 ![image](https://github.com/pjdohertygis/DeploymentOrderTool/assets/121051642/eecab626-de18-4f82-af53-c2c43cea5b8c)
 
