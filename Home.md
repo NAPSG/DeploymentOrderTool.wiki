@@ -32,7 +32,7 @@ Here is the web mapping application item in builder mode. This is where you make
   <img src="https://github.com/pjdohertygis/DeploymentOrderTool/assets/121051642/5ec68682-1dc1-461d-b4f9-c0233c689900" width="300">
 </p>
 
-4. Click **Select Data** and choose [5KM Grid Precalculation Table](https://fema.maps.arcgis.com/home/item.html?id=19335004a3f64fa7872a0809eeb76c3e). For **View**, choose "Selected features." **Label** the table "Run Order Table".
+4. Click **Select Data** and choose [5KM Grid Precalculation Table](https://fema.maps.arcgis.com/home/item.html?id=19335004a3f64fa7872a0809eeb76c3e). For **View**, choose "Selected features." **Label** the table "Run Order Table."
 
 <p align="center">
   <img src="https://github.com/pjdohertygis/DeploymentOrderTool/assets/121051642/fd1d8af6-19cd-4411-a3fc-72924276df5c" width="300">
@@ -55,7 +55,104 @@ Here is the web mapping application item in builder mode. This is where you make
 
 ## Map Widget
 Add text here
-![image](https://github.com/pjdohertygis/DeploymentOrderTool/assets/4256979/d3fae51b-b070-418d-a40e-d4f8053b57d7)
+<p align="center">
+  <img src="https://github.com/pjdohertygis/DeploymentOrderTool/assets/4256979/d3fae51b-b070-418d-a40e-d4f8053b57d7">
+</p>
+
+1. From the Insert tab on the left side of the screen, click and drag a **Map** widget into the experience builder.
+
+<p align="center">
+  <img src="https://github.com/pjdohertygis/DeploymentOrderTool/assets/121051642/b02b5cf1-25e4-4331-910e-738fa85e0733" width="300">
+</p>
+
+<p align="center">
+  <img src="https://github.com/pjdohertygis/DeploymentOrderTool/assets/121051642/90bea426-0a2f-48fb-8f34-5fe08a85bfa4" width="300">
+</p>
+
+2. With the new Map widget selected, the Map pane opens on the right side of the screen to its Content tab. Click **Select map** under the Content tab.
+
+<p align="center">
+  <img src="https://github.com/pjdohertygis/DeploymentOrderTool/assets/121051642/a842d914-71d6-43b9-b69f-b8cc35538ef3" width="300">
+</p>
+
+3. Then click **Select data**. Search for and select the web map [c6684b US&R Deployment Order Tool 2.0 Web Map](https://fema.maps.arcgis.com/home/item.html?id=3f0ef15c7ca647c1a43ec47927c6684b).
+
+<p align="center">
+  <img src="https://github.com/pjdohertygis/DeploymentOrderTool/assets/121051642/d13ea6cd-64a8-4b19-aad5-3856676be024" width="300">
+</p>
+
+4. Further down the Content tab, leave the **Initial view** as "Default."
+
+<p align="center">
+  <img src="https://github.com/pjdohertygis/DeploymentOrderTool/assets/121051642/69b6c992-4d18-442f-ab1a-9ce766125345" width="300">
+</p>
+
+5. Under **Tools**, the following should be turned on:
+
+a. Zoom
+
+b. Home
+
+c. Navigation
+
+d. Layers
+
+e. Basemap
+
+f. Measure
+
+g. Extent navigate
+
+<p align="center">
+  <img src="https://github.com/pjdohertygis/DeploymentOrderTool/assets/121051642/da58cf2c-472b-4c85-b820-bff8ceb39bd9" width="300">
+</p>
+
+6. For **Tools layout** and **Options**, leave the defaults.
+
+<p align="center">
+  <img src="https://github.com/pjdohertygis/DeploymentOrderTool/assets/121051642/9f4652fc-9c0b-4764-832c-0ac33157371e" width="300">
+</p>
+
+7. Under the Action tab, under Message action, click **Add a trigger**.
+
+<p align="center">
+  <img src="https://github.com/pjdohertygis/DeploymentOrderTool/assets/121051642/f3374402-ef6d-4331-a691-53de2f2322ea" width="300">
+</p>
+
+8. Then click **Record selection changes**.
+
+<p align="center">
+  <img src="https://github.com/pjdohertygis/DeploymentOrderTool/assets/121051642/6704fb71-57dd-48c9-b734-5817a6d06d0e" width="300">
+</p>
+
+
+9. Then click **Framework**.
+
+<p align="center">
+  <img src="https://github.com/pjdohertygis/DeploymentOrderTool/assets/121051642/8aaaf204-5cd0-43e1-99c1-faab977c89c0" width="300">
+</p>
+
+
+10. Then click **Select data records**.
+
+<p align="center">
+  <img src="https://github.com/pjdohertygis/DeploymentOrderTool/assets/121051642/ff66f027-9412-4a18-a151-6b54df0c37bb" width="300">
+</p>
+
+11. For Trigger data, select "5k USNG Grids (Display)". For the Action data, select "5KM Grid Precalculation Table."
+
+<p align="center">
+  <img src="https://github.com/pjdohertygis/DeploymentOrderTool/assets/121051642/cfb23f94-1be7-430d-a169-f58a580be784" width="300">
+</p>
+
+12. Under conditions, link "grid_id" to "grid_id."
+
+<p align="center">
+  <img src="https://github.com/pjdohertygis/DeploymentOrderTool/assets/121051642/fb66f418-46fc-47b4-9bca-770dd7d8ffec" width="300">
+</p>
+
+
+
 
 ## NearMe Widget
 Add text here
