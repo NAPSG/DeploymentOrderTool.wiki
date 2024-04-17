@@ -54,9 +54,9 @@ Here is the web mapping application item in builder mode. This is where you make
 
 
 ## Map Widget
-Add text here
+
 <p align="center">
-  <img src="https://github.com/pjdohertygis/DeploymentOrderTool/assets/4256979/d3fae51b-b070-418d-a40e-d4f8053b57d7">
+  <img src="https://github.com/pjdohertygis/DeploymentOrderTool/assets/121051642/e32fd235-6941-4880-9db1-11f5e6590342">
 </p>
 
 1. From the Insert tab on the left side of the screen, click and drag a **Map** widget into the experience builder.
@@ -156,6 +156,8 @@ g. Extent navigate
 
 ## NearMe Widget
 Add text here
+
+
 
 ## Search Widget
 Add text here
