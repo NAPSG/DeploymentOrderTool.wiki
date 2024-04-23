@@ -1,7 +1,7 @@
 Welcome to the DeploymentOrderTool wiki!
 
 # Web Map Detailed Instructions
-Here is the web map item. Within this item you can see the feature layers added to the map. https://fema.maps.arcgis.com/home/item.html?id=19335004a3f64fa7872a0809eeb76c3e&sublayer=0
+Here is the web map item. Within this item you can see the feature layers added to the map. https://fema.maps.arcgis.com/home/item.html?id=3f0ef15c7ca647c1a43ec47927c6684b
 
 ## USNG Feature Layer Display Configuration
 Add text here
