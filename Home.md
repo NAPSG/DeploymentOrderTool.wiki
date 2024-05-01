@@ -157,6 +157,31 @@ g. Extent navigate
 ## NearMe Widget
 Add text here
 
+1. From the Insert tab on the left side of the screen, click and drag a **Near Me** widget into the experience builder.
+
+<p align="center">
+  <img src="https://github.com/pjdohertygis/DeploymentOrderTool/assets/121051642/0ebba292-56eb-41e0-9d81-a4cd621a1d9d" width="300">
+</p>
+
+
+2. With the new Near Me widget selected, the Near Me pane opens on the right side of the screen to its Content tab. Under **Select a map widget**, click the drop-down menu to select "Map."
+
+<p align="center">
+  <img src="https://github.com/pjdohertygis/DeploymentOrderTool/assets/121051642/fb7e7a9d-e112-4eb2-a0b1-2a2c6a1e94ce" width="300">
+</p>
+
+
+3. Under Analysis Settings, click "c6684b US&R Deployment Order Tool 2.0 Web Map” to configure the analysis settings.
+
+<p align="center">
+  <img src="https://github.com/pjdohertygis/DeploymentOrderTool/assets/121051642/92181a06-56ef-45fe-9d33-7025778290ee" width="300">
+</p>
+
+
+4. Choose Specify a location as the Search Method. Label the heading Location. Search distance is 10 miles.
+
+
+
 
 
 ## Search Widget
