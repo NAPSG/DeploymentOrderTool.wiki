@@ -270,8 +270,7 @@ g. Extent navigate
        ii. Display field: Name
 
 <p align="center">
-  <img src="https://github.com/pjdohertygis/DeploymentOrderTool/assets/121051642/a7d7b221-3e45-4a0f-b997-6387df54271f" width="300">
-</p>
+  <img src="https://github.com/pjdohertygis/DeploymentOrderTool/assets/121051642/a7d7b221-3e45-4a0f-b997-6387df54271f"</p>
 
 
 8. Scroll down to **Results**. Ensure that "Feature count" and "Approximate distance" are checked.
