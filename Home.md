@@ -171,14 +171,72 @@ Add text here
 </p>
 
 
-3. Under Analysis Settings, click "c6684b US&R Deployment Order Tool 2.0 Web Map” to configure the analysis settings.
+3. Under **Analysis Settings**, choose "c6684b US&R Deployment Order Tool 2.0 Web Map” to configure the analysis settings.
 
 <p align="center">
   <img src="https://github.com/pjdohertygis/DeploymentOrderTool/assets/121051642/92181a06-56ef-45fe-9d33-7025778290ee" width="300">
 </p>
 
 
-4. Choose Specify a location as the Search Method. Label the heading Location. Search distance is 10 miles.
+4. Choose "Specify a location" as the **Search Method**. Label the **Heading** "Location." **Search distance** is "10 miles."
+
+<p align="center">
+  <img src="https://github.com/pjdohertygis/DeploymentOrderTool/assets/121051642/98dcabba-530d-429b-bf0d-d9aab087fd1e" width="300">
+</p>
+
+
+5. For **Inputs**, leave the defaults selected.
+
+<p align="center">
+  <img src="https://github.com/pjdohertygis/DeploymentOrderTool/assets/121051642/709bd645-97b2-41f6-a6d7-fee0b2549480" width="300">
+</p>
+
+
+6. Near the bottom of the Analysis Settings pane, click "Add Analysis."
+
+<p align="center">
+  <img src="https://github.com/pjdohertygis/DeploymentOrderTool/assets/121051642/16abfff2-14b6-444f-af66-e51f908dc474" width="300">
+</p>
+
+
+7. A new pane opens titled Edit Analysis. For the following layers, complete these analysis settings:
+    A) US&R Catalog (Fed, State, Local - work in progress)
+        i. Label: US&R Resources (Fed, State, Local)
+       ii. Analysis Type: Proximity
+      iii. Display Field: Task Force Designation
+       iv. Sort features: Distance
+        v. Highlight results on map: switched on
+    B) State Emergency Operations Center (HIFLD)
+        i. Label: State EOC
+       ii. Analysis Type: Proximity
+      iii. Display field: name
+       iv. Sort features: Distance
+    C) Local Emergency Operations Center (HIFLD)
+        i. Label: Local EOC
+       ii. Display field: NAME
+    D) Fire and Emergency Medical Service (EMS) Stations (HIFLD)
+        i. Label: Fire and EMS
+       ii. Display field: NAME
+    E) Hotels (Responder Lodging 2021)
+        i. Label: Hotels (Responder Lodging 2021)
+       ii. Display field: Hotel Name
+    F) Major Sport Venues (HIFLD)
+        i. Label: Major Sport Venues
+       ii. Display field: NAME
+    G) Convention Centers/Fairgrounds (HIFLD)
+        i. Label: Convention/Fairgrounds (HIFLD)
+       ii. Display field: NAME
+    H) 1,000,000 or more
+        i. Label: Airport (Large)
+       ii. Display field: Name
+    I) 100,000 - 999,999
+        i. Label: Airport (Medium)
+       ii. Display field: Name
+    J) Less than 100,000
+        i. Label: Airport (Small)
+       ii. Display field: Name
+
+
 
 
 
