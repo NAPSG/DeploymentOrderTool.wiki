@@ -155,7 +155,6 @@ g. Extent navigate
 
 
 ## NearMe Widget
-Add text here
 
 1. From the Insert tab on the left side of the screen, click and drag a **Near Me** widget into the experience builder.
 
@@ -192,49 +191,109 @@ Add text here
 </p>
 
 
-6. Near the bottom of the Analysis Settings pane, click "Add Analysis."
+6. Near the bottom of the **Analysis Settings** pane, click "Add Analysis."
 
+
+
+7. A new pane opens titled **Edit Analysis**. For the following layers, complete these analysis settings. Click "OK" after completing each layer. Then click "Add Analysis" again to start the next layer. 
 <p align="center">
   <img src="https://github.com/pjdohertygis/DeploymentOrderTool/assets/121051642/16abfff2-14b6-444f-af66-e51f908dc474" width="300">
 </p>
 
-
-7. A new pane opens titled Edit Analysis. For the following layers, complete these analysis settings:
     A) US&R Catalog (Fed, State, Local - work in progress)
+
         i. Label: US&R Resources (Fed, State, Local)
+
        ii. Analysis Type: Proximity
+
       iii. Display Field: Task Force Designation
+
        iv. Sort features: Distance
+
         v. Highlight results on map: switched on
+
     B) State Emergency Operations Center (HIFLD)
+
         i. Label: State EOC
+
        ii. Analysis Type: Proximity
+
       iii. Display field: name
+
        iv. Sort features: Distance
+
     C) Local Emergency Operations Center (HIFLD)
+
         i. Label: Local EOC
+
        ii. Display field: NAME
     D) Fire and Emergency Medical Service (EMS) Stations (HIFLD)
+
         i. Label: Fire and EMS
+
        ii. Display field: NAME
+
     E) Hotels (Responder Lodging 2021)
+
         i. Label: Hotels (Responder Lodging 2021)
+
        ii. Display field: Hotel Name
+
     F) Major Sport Venues (HIFLD)
+
         i. Label: Major Sport Venues
+
        ii. Display field: NAME
+
     G) Convention Centers/Fairgrounds (HIFLD)
+
         i. Label: Convention/Fairgrounds (HIFLD)
+
        ii. Display field: NAME
+
     H) 1,000,000 or more
+
         i. Label: Airport (Large)
+
        ii. Display field: Name
+
     I) 100,000 - 999,999
+
         i. Label: Airport (Medium)
+
        ii. Display field: Name
+
     J) Less than 100,000
+
         i. Label: Airport (Small)
+
        ii. Display field: Name
+
+<p align="center">
+  <img src="https://github.com/pjdohertygis/DeploymentOrderTool/assets/121051642/a7d7b221-3e45-4a0f-b997-6387df54271f" width="300">
+</p>
+
+
+8. Scroll down to **Results**. Ensure that "Feature count" and "Approximate distance" are checked.
+
+<p align="center">
+  <img src="https://github.com/pjdohertygis/DeploymentOrderTool/assets/121051642/57fff39d-406f-497e-a537-496871637099" width="300">
+</p>
+
+
+9. Return to the Content tab of the Near Me widget pane. Under **General Settings**, you can add a custom message to the widget. For example:
+    
+<p align="center">
+  <img src="https://github.com/pjdohertygis/DeploymentOrderTool/assets/121051642/74f47360-1d7f-496e-a79b-0426df895f16"</p>
+
+
+
+10. Rename the widget. On the table of contents pane where the Near Me widget is selected on the left side of the screen, hover your mouse on the right side of the Near Me widget row. Click the 3 horizontal dots and select **Rename**. Change "Near Me" to "POA."
+
+<p align="center">
+  <img src="https://github.com/pjdohertygis/DeploymentOrderTool/assets/121051642/7666a770-d6e6-4db4-a5ca-cbecbc1a5abd"</p>
+
+
 
 
 
