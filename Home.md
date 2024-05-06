@@ -160,7 +160,7 @@ Add text here
 1. From the Insert tab on the left side of the screen, click and drag a **Near Me** widget into the experience builder.
 
 <p align="center">
-  <img src="https://github.com/pjdohertygis/DeploymentOrderTool/assets/121051642/0ebba292-56eb-41e0-9d81-a4cd621a1d9d" width="300">
+  <img src="https://github.com/pjdohertygis/DeploymentOrderTool/assets/121051642/9a9bec14-7f89-484c-8c31-16f6d869722f" width="300">
 </p>
 
 
