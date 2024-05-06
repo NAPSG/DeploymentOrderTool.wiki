@@ -193,6 +193,10 @@ g. Extent navigate
 
 6. Near the bottom of the **Analysis Settings** pane, click "Add Analysis."
 
+<p align="center">
+  <img src="https://github.com/pjdohertygis/DeploymentOrderTool/assets/121051642/a4aa9fe4-0f4d-44e0-922d-33ff8ebddba4"</p>
+
+
 
 
 7. A new pane opens titled **Edit Analysis**. For the following layers, complete these analysis settings. Click "OK" after completing each layer. Then click "Add Analysis" again to start the next layer. 
@@ -200,75 +204,53 @@ g. Extent navigate
   <img src="https://github.com/pjdohertygis/DeploymentOrderTool/assets/121051642/16abfff2-14b6-444f-af66-e51f908dc474" width="300">
 </p>
 
-    A) US&R Catalog (Fed, State, Local - work in progress)
+A) **US&R Catalog (Fed, State, Local - work in progress)**
+* **Label:** US&R Resources (Fed, State, Local)
+* **Analysis Type:** Proximity
+* **Display Field:** Task Force Designation
+* **Sort features:** Distance
+* **Highlight results on map:** switched on
 
-        i. Label: US&R Resources (Fed, State, Local)
+B) **State Emergency Operations Center (HIFLD)**
+* **Label:** State EOC
+* **Analysis Type:** Proximity
+* **Display field:** name
+* **Sort features:** Distance
 
-       ii. Analysis Type: Proximity
+C) **Local Emergency Operations Center (HIFLD)**
+* **Label:** Local EOC
+* **Display field:** NAME
 
-      iii. Display Field: Task Force Designation
+D) **Fire and Emergency Medical Service (EMS) Stations (HIFLD)**
+* **Label:** Fire and EMS
+* **Display field:** NAME
 
-       iv. Sort features: Distance
+E) **Hotels (Responder Lodging 2021)**
+* **Label:** Hotels (Responder Lodging 2021)
+* **Display field:** Hotel Name
 
-        v. Highlight results on map: switched on
+F) **Major Sport Venues (HIFLD)**
+* **Label:** Major Sport Venues
+* **Display field:** NAME
 
-    B) State Emergency Operations Center (HIFLD)
+G) **Convention Centers/Fairgrounds (HIFLD)**
+* **Label:** Convention/Fairgrounds (HIFLD)
+* **Display field:** NAME
 
-        i. Label: State EOC
+H) **1,000,000 or more**
+* **Label:** Airport (Large)
+* **Display field:** Name
 
-       ii. Analysis Type: Proximity
+I) **100,000 - 999,999**
+* **Label:** Airport (Medium)
+* **Display field:** Name
 
-      iii. Display field: name
+J) **Less than 100,000**
+* **Label:** Airport (Small)
+* **Display field:** Name
 
-       iv. Sort features: Distance
 
-    C) Local Emergency Operations Center (HIFLD)
-
-        i. Label: Local EOC
-
-       ii. Display field: NAME
-    D) Fire and Emergency Medical Service (EMS) Stations (HIFLD)
-
-        i. Label: Fire and EMS
-
-       ii. Display field: NAME
-
-    E) Hotels (Responder Lodging 2021)
-
-        i. Label: Hotels (Responder Lodging 2021)
-
-       ii. Display field: Hotel Name
-
-    F) Major Sport Venues (HIFLD)
-
-        i. Label: Major Sport Venues
-
-       ii. Display field: NAME
-
-    G) Convention Centers/Fairgrounds (HIFLD)
-
-        i. Label: Convention/Fairgrounds (HIFLD)
-
-       ii. Display field: NAME
-
-    H) 1,000,000 or more
-
-        i. Label: Airport (Large)
-
-       ii. Display field: Name
-
-    I) 100,000 - 999,999
-
-        i. Label: Airport (Medium)
-
-       ii. Display field: Name
-
-    J) Less than 100,000
-
-        i. Label: Airport (Small)
-
-       ii. Display field: Name
-
+When finished adding analysis settings for each layer, the result will look like the following screenshot:
 <p align="center">
   <img src="https://github.com/pjdohertygis/DeploymentOrderTool/assets/121051642/a7d7b221-3e45-4a0f-b997-6387df54271f"</p>
 
