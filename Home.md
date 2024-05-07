@@ -353,7 +353,7 @@ At the bottom of the Action settings pane, change the **Zoom scale** to custom a
 
 
 
-
+## Experience Builder Table of Contents? - describing which widgets are in sidecar 1 and sidecar 2
 
 ## Coordinates Widget?
 
