@@ -285,5 +285,55 @@ When finished adding analysis settings for each layer, the result will look like
 ## Search Widget
 Add text here
 
+1. Make sure the web map is selected on the table of contents pane.
+
+<p align="center">
+  <img src="https://github.com/pjdohertygis/DeploymentOrderTool/assets/121051642/90dd966f-eeb2-429e-af91-841be06a7115"</p>
+
+Click **Insert** on the top left.
+
+<p align="center">
+  <img src="https://github.com/pjdohertygis/DeploymentOrderTool/assets/121051642/edaf43c4-8e99-4857-8d0b-0cb57253834d"</p>
+
+Then click and drag the **Search** widget in the experience builder.
+
+<p align="center">
+  <img src="https://github.com/pjdohertygis/DeploymentOrderTool/assets/121051642/a82cf2c3-27c3-4488-b08b-72ebcaf197ba"</p>
+
+2. The search pane opens on the right side of the screen. Under the Content tab, click **New search source.** Then select **Layer source.**
+
+<p align="center">
+  <img src="https://github.com/pjdohertygis/DeploymentOrderTool/assets/121051642/bfffb965-85fc-4f7a-8b9e-7f51c9083ac7"</p>
+
+3. From the Set layer source pane, click **Select data.** Expand the layer "c6684b US&R Deployment Order Tool 2.0 Web Map."
+
+4. Choose "1,000,000 or more" as the data layer and leave the view as Default.
+* **Label:** Large Airports
+* **Select searching fields:** Name
+* **Display fields:** Name
+
+<p align="center">
+  <img src="https://github.com/pjdohertygis/DeploymentOrderTool/assets/121051642/9df9ad33-a3da-4191-9a73-65b1289bf3bf"</p>
+
+5. Repeat this step for the following layers:
+100,000-999,999
+* **Label:** Medium Airports
+* **Select searching fields:** Name
+* **Display fields:** Name
+
+Less than 100,000
+* **Label:** Small Airports
+* **Select searching fields:** Name
+* **Display fields:** Name
+
+6. Click New search source again. Choose Locator source. Select utility. Under Organization, Geocoding, choose ArcGIS World Geocoding Service.
+Search USA Only Locator
+* **Label:** Search USA Only Locator
+* **Display fields:** Default Address
+
+
+
+
+
 ##Job-Aid (Windows)
 Add text here
