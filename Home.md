@@ -282,8 +282,7 @@ When finished adding analysis settings for each layer, the result will look like
 
 
 
-## Search Widget
-Add text here
+## Search Widget (In Progress)
 
 1. Make sure the web map is selected on the table of contents pane.
 
@@ -333,7 +332,13 @@ Search USA Only Locator
 
 
 
+##Coordinates Widget?
 
+##Route Analysis?
+
+##Share?
+
+##Edit?
 
 ##Job-Aid (Windows)
 Add text here
