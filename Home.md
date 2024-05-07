@@ -282,7 +282,7 @@ When finished adding analysis settings for each layer, the result will look like
 
 
 
-## Search Widget (In Progress)
+## Search Widget
 
 1. Make sure the web map is selected on the table of contents pane.
 
