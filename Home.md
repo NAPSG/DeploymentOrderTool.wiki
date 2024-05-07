@@ -326,7 +326,7 @@ Then click and drag the **Search** widget in the experience builder.
 * **Select searching fields:** Name
 * **Display fields:** Name
 
-6. Click New search source again. Choose Locator source. Select utility. Under Organization, Geocoding, choose Search USA Only Locator.
+6. Click **New search source** again. Choose **Locator source.** Select **utility.** Under Organization, Geocoding, choose "Search USA Only Locator."
 * **Label:** Search USA Only Locator
 * **Display fields:** Default Address
 
