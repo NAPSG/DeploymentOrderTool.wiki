@@ -315,20 +315,42 @@ Then click and drag the **Search** widget in the experience builder.
   <img src="https://github.com/pjdohertygis/DeploymentOrderTool/assets/121051642/9df9ad33-a3da-4191-9a73-65b1289bf3bf"</p>
 
 5. Repeat this step for the following layers:
-100,000-999,999
+
+**100,000-999,999**
 * **Label:** Medium Airports
 * **Select searching fields:** Name
 * **Display fields:** Name
 
-Less than 100,000
+**Less than 100,000**
 * **Label:** Small Airports
 * **Select searching fields:** Name
 * **Display fields:** Name
 
-6. Click New search source again. Choose Locator source. Select utility. Under Organization, Geocoding, choose ArcGIS World Geocoding Service.
-Search USA Only Locator
+6. Click New search source again. Choose Locator source. Select utility. Under Organization, Geocoding, choose Search USA Only Locator.
 * **Label:** Search USA Only Locator
 * **Display fields:** Default Address
+
+7. Switch to the Action tab within the Search widget pane. Click **Add a trigger.** Choose **Record selection changes.** Choose **Map.** Then "Zoom to." Click **Select data.** Choose the following data layers and for each data layer, leave the view as default: 
+* **Less than 100,000**
+* **100,000 - 999,999**
+* **1,000,000 or more**
+* **Search USA Only Locator**
+
+At the bottom of the Action settings pane, change the **Zoom scale** to custom as "36,000." 
+
+<p align="center">
+  <img src="https://github.com/pjdohertygis/DeploymentOrderTool/assets/121051642/325d6d84-07a2-4776-af86-74ec59612da4"</p>
+
+8. Returning to the Action tab of the Search widget pane, click **Add a trigger.** Choose **Record selection changes.** Choose **Map.** Then "Flash." Repeat this step again and choose "Filter."
+
+<p align="center">
+  <img src="https://github.com/pjdohertygis/DeploymentOrderTool/assets/121051642/630a91c3-1bb2-42ad-b227-93f380d4b7c0"</p>
+
+
+
+
+
+
 
 
 
