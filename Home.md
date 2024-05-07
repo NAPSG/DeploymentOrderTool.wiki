@@ -312,7 +312,8 @@ Then click and drag the **Search** widget in the experience builder.
 * **Display fields:** Name
 
 <p align="center">
-  <img src="https://github.com/pjdohertygis/DeploymentOrderTool/assets/121051642/9df9ad33-a3da-4191-9a73-65b1289bf3bf"</p>
+  <img src="https://github.com/pjdohertygis/DeploymentOrderTool/assets/121051642/9df9ad33-a3da-4191-9a73-65b1289bf3bf" width="300">
+</p>
 
 5. Repeat this step for the following layers:
 
