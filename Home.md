@@ -446,6 +446,20 @@ When finished adding analysis settings for each layer, the result will look like
 
 
 
+## Share Widget
+
+**Purpose**: The Share widget can generate a URL so users can send a link to coworkers with the option of including the URL parameters. If a user has zoomed into a location, the shared URL will show the map at that same location and extent as the original user. This makes collaboration easier and more seamless. 
+
+1. Insert Share widget.
+
+<p align="center">
+  <img src="https://github.com/pjdohertygis/DeploymentOrderTool/assets/121051642/c7acfa8a-0ba6-476b-98a0-650d5e4b74d8"</p>
+
+
+2. Under **Share options**, leave "QR code" and "Email" checked, but uncheck all the other options.
+
+<p align="center">
+  <img src="https://github.com/pjdohertygis/DeploymentOrderTool/assets/121051642/d741a244-cfc3-4bea-8756-ab3340dbecc8"</p>
 
 
 
@@ -457,13 +471,6 @@ When finished adding analysis settings for each layer, the result will look like
 
 
 
-
-
-
-
-
-
-## Share?
 
 ## Edit?
 
