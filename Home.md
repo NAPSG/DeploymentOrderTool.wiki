@@ -12,48 +12,38 @@ Add text here
 # Web App Detailed Instructions
 Here is the web mapping application item in builder mode. This is where you make changes to the configuration of the application. https://experience.arcgis.com/builder/?id=9c74a78957d24994af8536ce1015f197
 
-## Table Widget
+## Experience Builder Table of Contents & Outline
+
+**Purpose:** This is a description for navigating the experience builder if you need to find a widget to edit.
+
+1. Upon opening the Experience Builder, the table of contents will show the outline for the Instructions Pop-up.
 
 <p align="center">
-  <img src="https://github.com/pjdohertygis/DeploymentOrderTool/assets/121051642/35abd94e-6fb1-4ef7-8b18-0883f553d395">
-</p>
+  <img src="https://github.com/pjdohertygis/DeploymentOrderTool/assets/121051642/57992008-ea83-4f3a-8d55-fa37f4941227"</p>
 
-1. Insert a new widget by clicking on the **Table** option and dragging it into the experience builder.
- 
-<p align="center">
-  <img src="https://github.com/pjdohertygis/DeploymentOrderTool/assets/121051642/dedb69eb-49d1-4cf6-b1ee-8b7d00fefb3e" width="300">
-</p>
-
-2. With the new Table widget selected, the Table pane opens on the right side of the screen to its Content tab. For **Arrangement style**, leave the default "Tabs" style.
-
-3. Click **New Sheet** on the Content tab to configure the table.
+2. Click Page at the top left to switch the outline over to edit the sidecars and widgets.
 
 <p align="center">
-  <img src="https://github.com/pjdohertygis/DeploymentOrderTool/assets/121051642/5ec68682-1dc1-461d-b4f9-c0233c689900" width="300">
-</p>
+  <img src="https://github.com/pjdohertygis/DeploymentOrderTool/assets/121051642/b90b7051-4937-41b7-8e83-eb81c6f33119"</p>
 
-4. Click **Select Data** and choose [5KM Grid Precalculation Table](https://fema.maps.arcgis.com/home/item.html?id=19335004a3f64fa7872a0809eeb76c3e). For **View**, choose "Selected features." **Label** the table "Run Order Table."
-
-<p align="center">
-  <img src="https://github.com/pjdohertygis/DeploymentOrderTool/assets/121051642/fd1d8af6-19cd-4411-a3fc-72924276df5c" width="300">
-</p>
-
-5. Under **Configure fields**, select "Customize". Then under **Select fields for initial display**, choose _Task Force_, _Miles_, _Minutes_, _IST Cashe/HEPP_, and _grid_id_ (5 fields in total).
+3. Expand the Body of the Outline by pressing on the caret symbol so that it points down, expanding **Row 2**, **Sidecar**, and **Widget Controller**. The Sidecar is split into two sections. The First Sidecar section contains the **Web Map**, **Search Widget**, and **Coordinates Widget**. The Second Sidecar section contains the **Table**. Below the Sidecar in the Outline, Widget Controller is listed. The Widget Controller is a toolbar located on the right side of the screen containing **POA** (NearMe Widget), **Route** analysis, **Share**, and **Edit** functions.
 
 <p align="center">
-  <img src="https://github.com/pjdohertygis/DeploymentOrderTool/assets/121051642/eecab626-de18-4f82-af53-c2c43cea5b8c" width="300">
-</p>
+  <img src="https://github.com/pjdohertygis/DeploymentOrderTool/assets/121051642/f2e50fdd-7818-4feb-9ead-e445482db241"</p>
 
-6. Under **tools**, "Show record count" is the only tool turned on.
+
+4. When a widget or item is highlighted on the Outline/Table of Contents panel, a panel opens on the right side of the screen to edit Content, Style, and Actions. 
 
 <p align="center">
-  <img src="https://github.com/pjdohertygis/DeploymentOrderTool/assets/121051642/44ebe0be-249a-4e0d-8141-cdda16b88201" width="300">
-</p>
-
+  <img src="https://github.com/pjdohertygis/DeploymentOrderTool/assets/121051642/9145bd79-5434-4d4a-bfa8-93a9ad97f60a"</p>
 
 
 
 ## Map Widget
+
+**Purpose**: The Map widget displays the geographic information created to allow the user to click a location of the deployment destination, which then initiates the Deployment Order list to populate on the Table widget. Users can zoom in/out, move the map around, and search for an address or place.
+
+**Layers Used**: [cc6684b US&R Deployment Order Tool 2.0 Web Map](https://fema.maps.arcgis.com/home/item.html?id=3f0ef15c7ca647c1a43ec47927c6684b)
 
 <p align="center">
   <img src="https://github.com/pjdohertygis/DeploymentOrderTool/assets/121051642/e32fd235-6941-4880-9db1-11f5e6590342">
@@ -152,137 +142,11 @@ g. Extent navigate
 </p>
 
 
-
-
-## NearMe Widget
-
-1. From the Insert tab on the left side of the screen, click and drag a **Near Me** widget into the experience builder.
-
-<p align="center">
-  <img src="https://github.com/pjdohertygis/DeploymentOrderTool/assets/121051642/9a9bec14-7f89-484c-8c31-16f6d869722f" width="300">
-</p>
-
-
-2. With the new Near Me widget selected, the Near Me pane opens on the right side of the screen to its Content tab. Under **Select a map widget**, click the drop-down menu to select "Map."
-
-<p align="center">
-  <img src="https://github.com/pjdohertygis/DeploymentOrderTool/assets/121051642/fb7e7a9d-e112-4eb2-a0b1-2a2c6a1e94ce" width="300">
-</p>
-
-
-3. Under **Analysis Settings**, choose "c6684b US&R Deployment Order Tool 2.0 Web Map” to configure the analysis settings.
-
-<p align="center">
-  <img src="https://github.com/pjdohertygis/DeploymentOrderTool/assets/121051642/92181a06-56ef-45fe-9d33-7025778290ee" width="300">
-</p>
-
-
-4. Choose "Specify a location" as the **Search Method**. Label the **Heading** "Location." **Search distance** is "10 miles."
-
-<p align="center">
-  <img src="https://github.com/pjdohertygis/DeploymentOrderTool/assets/121051642/98dcabba-530d-429b-bf0d-d9aab087fd1e" width="300">
-</p>
-
-
-5. For **Inputs**, leave the defaults selected.
-
-<p align="center">
-  <img src="https://github.com/pjdohertygis/DeploymentOrderTool/assets/121051642/709bd645-97b2-41f6-a6d7-fee0b2549480" width="300">
-</p>
-
-
-6. Near the bottom of the **Analysis Settings** pane, click "Add Analysis."
-
-<p align="center">
-  <img src="https://github.com/pjdohertygis/DeploymentOrderTool/assets/121051642/a4aa9fe4-0f4d-44e0-922d-33ff8ebddba4"</p>
-
-
-
-
-7. A new pane opens titled **Edit Analysis**. For the following layers, complete these analysis settings. Click "OK" after completing each layer. Then click "Add Analysis" again to start the next layer. 
-<p align="center">
-  <img src="https://github.com/pjdohertygis/DeploymentOrderTool/assets/121051642/16abfff2-14b6-444f-af66-e51f908dc474" width="300">
-</p>
-
-A) **US&R Catalog (Fed, State, Local - work in progress)**
-* **Label:** US&R Resources (Fed, State, Local)
-* **Analysis Type:** Proximity
-* **Display Field:** Task Force Designation
-* **Sort features:** Distance
-* **Highlight results on map:** switched on
-
-B) **State Emergency Operations Center (HIFLD)**
-* **Label:** State EOC
-* **Analysis Type:** Proximity
-* **Display field:** name
-* **Sort features:** Distance
-
-C) **Local Emergency Operations Center (HIFLD)**
-* **Label:** Local EOC
-* **Display field:** NAME
-
-D) **Fire and Emergency Medical Service (EMS) Stations (HIFLD)**
-* **Label:** Fire and EMS
-* **Display field:** NAME
-
-E) **Hotels (Responder Lodging 2021)**
-* **Label:** Hotels (Responder Lodging 2021)
-* **Display field:** Hotel Name
-
-F) **Major Sport Venues (HIFLD)**
-* **Label:** Major Sport Venues
-* **Display field:** NAME
-
-G) **Convention Centers/Fairgrounds (HIFLD)**
-* **Label:** Convention/Fairgrounds (HIFLD)
-* **Display field:** NAME
-
-H) **1,000,000 or more**
-* **Label:** Airport (Large)
-* **Display field:** Name
-
-I) **100,000 - 999,999**
-* **Label:** Airport (Medium)
-* **Display field:** Name
-
-J) **Less than 100,000**
-* **Label:** Airport (Small)
-* **Display field:** Name
-
-
-When finished adding analysis settings for each layer, the result will look like the following screenshot:
-<p align="center">
-  <img src="https://github.com/pjdohertygis/DeploymentOrderTool/assets/121051642/a7d7b221-3e45-4a0f-b997-6387df54271f"</p>
-
-
-8. Scroll down to **Results**. Ensure that "Feature count" and "Approximate distance" are checked.
-
-<p align="center">
-  <img src="https://github.com/pjdohertygis/DeploymentOrderTool/assets/121051642/57fff39d-406f-497e-a537-496871637099" width="300">
-</p>
-
-
-9. Return to the Content tab of the Near Me widget pane. Under **General Settings**, you can add a custom message to the widget. For example:
-    
-<p align="center">
-  <img src="https://github.com/pjdohertygis/DeploymentOrderTool/assets/121051642/74f47360-1d7f-496e-a79b-0426df895f16"</p>
-
-
-
-10. Rename the widget. On the table of contents pane where the Near Me widget is selected on the left side of the screen, hover your mouse on the right side of the Near Me widget row. Click the 3 horizontal dots and select **Rename**. Change "Near Me" to "POA."
-
-<p align="center">
-  <img src="https://github.com/pjdohertygis/DeploymentOrderTool/assets/121051642/7666a770-d6e6-4db4-a5ca-cbecbc1a5abd"</p>
-
-
-
-
-
-
-
-
-
 ## Search Widget
+
+**Purpose**: The Search widget is added to the Web Map so that users can quickly move the map to a specific address or location. The layers listed below allow for quicker searches. The user can type in an airport name into the search bar to quickly locate it. Also, the Search USA Only Locator limits the search results to only those within the United States since the tool is US based, which trims the search results down to the essential results.
+
+**Layers Used**: [USA Airports](https://fema.maps.arcgis.com/home/item.html?id=5d93352406744d658d9c1f43f12b560c), Search USA Only Locator
 
 1. Make sure the web map is selected on the table of contents pane.
 
@@ -353,18 +217,251 @@ At the bottom of the Action settings pane, change the **Zoom scale** to custom a
 
 
 
-## Experience Builder Table of Contents? 
+## Coordinates Widget
 
-- describing which widgets are in sidecar 1 and sidecar 2
+**Purpose**: The Coordinates widget displays coordinate values for the web map. This is configured to display USNG at the bottom left of the screen based on the user's cursor location. The user might need USNG coordinate to copy it to their form or double check their work.
+
+**Coordinate System**: WGS_1984_Web_Mercator_Auxilary_Sphere
+
+1. Insert a Coordinates widget.
 
 <p align="center">
-  <img src="https://github.com/pjdohertygis/DeploymentOrderTool/assets/121051642/50b077a3-e30d-4f26-8ae8-216e361d3190"</p>
+  <img src="https://github.com/pjdohertygis/DeploymentOrderTool/assets/121051642/526d7a5a-69b4-4ea5-8677-87efe380da81">
+</p>
+
+2. From the Coordinates panel, select "Map" under the **Select a Map widget** dropdown menu.
+
+<p align="center">
+  <img src="https://github.com/pjdohertygis/DeploymentOrderTool/assets/121051642/048195f9-317c-4308-af74-914cf6c498b3">
+</p>
+
+3. Leave the default **Output coordinate system** and **Display options**.
+
+4. Click on the Output coordinate system: **WGS_1984_Web_Mercator_Auxilary_Sphere** to open the Configure panel.
+
+5. The well-known ID should be autopopulated with "3857."
+
+6. Under the **Display units** dropdown menu, select "USNG." Leave the Elevation unit as "Metric."
+
+<p align="center">
+  <img src="https://github.com/pjdohertygis/DeploymentOrderTool/assets/121051642/7120133c-9b8b-48e7-a2ee-acc5862df910">
+</p>
 
 
 
-## Coordinates Widget?
 
-## Route Analysis?
+
+## Table Widget
+
+**Purpose**: The Table widget displays the 5KM Grid Precalculation Table. You can choose which fields are displayed and turn on tools such as search and selection. The Table is interactive so the user can sort the data.
+
+**Layers Used**: [Deployment Order 5k Calculated Drivetimes](https://fema.maps.arcgis.com/home/item.html?id=19335004a3f64fa7872a0809eeb76c3e)
+ 
+<p align="center">
+  <img src="https://github.com/pjdohertygis/DeploymentOrderTool/assets/121051642/35abd94e-6fb1-4ef7-8b18-0883f553d395">
+</p>
+
+1. Insert a new widget by clicking on the **Table** option and dragging it into the experience builder.
+ 
+<p align="center">
+  <img src="https://github.com/pjdohertygis/DeploymentOrderTool/assets/121051642/dedb69eb-49d1-4cf6-b1ee-8b7d00fefb3e" width="300">
+</p>
+
+2. With the new Table widget selected, the Table pane opens on the right side of the screen to its Content tab. For **Arrangement style**, leave the default "Tabs" style.
+
+3. Click **New Sheet** on the Content tab to configure the table.
+
+<p align="center">
+  <img src="https://github.com/pjdohertygis/DeploymentOrderTool/assets/121051642/5ec68682-1dc1-461d-b4f9-c0233c689900" width="300">
+</p>
+
+4. Click **Select Data** and choose [5KM Grid Precalculation Table](https://fema.maps.arcgis.com/home/item.html?id=19335004a3f64fa7872a0809eeb76c3e). For **View**, choose "Selected features." **Label** the table "Run Order Table."
+
+<p align="center">
+  <img src="https://github.com/pjdohertygis/DeploymentOrderTool/assets/121051642/fd1d8af6-19cd-4411-a3fc-72924276df5c" width="300">
+</p>
+
+5. Under **Configure fields**, select "Customize". Then under **Select fields for initial display**, choose _Task Force_, _Miles_, _Minutes_, _IST Cashe/HEPP_, and _grid_id_ (5 fields in total).
+
+<p align="center">
+  <img src="https://github.com/pjdohertygis/DeploymentOrderTool/assets/121051642/eecab626-de18-4f82-af53-c2c43cea5b8c" width="300">
+</p>
+
+6. Under **tools**, "Show record count" is the only tool turned on.
+
+<p align="center">
+  <img src="https://github.com/pjdohertygis/DeploymentOrderTool/assets/121051642/44ebe0be-249a-4e0d-8141-cdda16b88201" width="300">
+</p>
+
+
+
+
+
+
+## NearMe Widget (Renamed "POA")
+
+**Purpose**: Users can use the NearMe widget to find and analyze features within a specified distance of a defined location. For example, the user can click a point on the map and generate a list of hotels within 3 miles from the point.
+
+**Layers Used**: [c6684b US&R Deployment Order Tool 2.0 Web Map](https://fema.maps.arcgis.com/home/item.html?id=3f0ef15c7ca647c1a43ec47927c6684b), [USA Airports](https://fema.maps.arcgis.com/home/item.html?id=5d93352406744d658d9c1f43f12b560c), [Convention Centers/Fairgrounds](https://fema.maps.arcgis.com/home/item.html?id=86c323b5d44748228ef10bc8b452d9f7), [Major Sport Venues](https://fema.maps.arcgis.com/home/item.html?id=1f538e9e89e642f1b077872933401d8d), [Hotels](https://fema.maps.arcgis.com/home/item.html?id=3be93712f5c4429683dc4bfcab378926), [Fire and EMS Stations](https://fema.maps.arcgis.com/home/item.html?id=b0aaa5d6f376467884cab24f7139a2bf), [Local EOCs](https://fema.maps.arcgis.com/home/item.html?id=874798faedc74358bac9bbe1867af3c7), [FEMA and State EOCs](https://fema.maps.arcgis.com/home/item.html?id=40ea5292e32045499691baeffeda8c00)
+
+1. From the Insert tab on the left side of the screen, click and drag a **Near Me** widget into the experience builder.
+
+<p align="center">
+  <img src="https://github.com/pjdohertygis/DeploymentOrderTool/assets/121051642/9a9bec14-7f89-484c-8c31-16f6d869722f" width="300">
+</p>
+
+2. With the new Near Me widget selected, the Near Me pane opens on the right side of the screen to its Content tab. Under **Select a map widget**, click the drop-down menu to select "Map."
+
+<p align="center">
+  <img src="https://github.com/pjdohertygis/DeploymentOrderTool/assets/121051642/fb7e7a9d-e112-4eb2-a0b1-2a2c6a1e94ce" width="300">
+</p>
+
+3. Under **Analysis Settings**, choose "c6684b US&R Deployment Order Tool 2.0 Web Map” to configure the analysis settings.
+
+<p align="center">
+  <img src="https://github.com/pjdohertygis/DeploymentOrderTool/assets/121051642/92181a06-56ef-45fe-9d33-7025778290ee" width="300">
+</p>
+
+4. Choose "Specify a location" as the **Search Method**. Label the **Heading** "Location." **Search distance** is "10 miles."
+
+<p align="center">
+  <img src="https://github.com/pjdohertygis/DeploymentOrderTool/assets/121051642/98dcabba-530d-429b-bf0d-d9aab087fd1e" width="300">
+</p>
+
+5. For **Inputs**, leave the defaults selected.
+
+<p align="center">
+  <img src="https://github.com/pjdohertygis/DeploymentOrderTool/assets/121051642/709bd645-97b2-41f6-a6d7-fee0b2549480" width="300">
+</p>
+
+6. Near the bottom of the **Analysis Settings** pane, click "Add Analysis."
+
+<p align="center">
+  <img src="https://github.com/pjdohertygis/DeploymentOrderTool/assets/121051642/a4aa9fe4-0f4d-44e0-922d-33ff8ebddba4"</p>
+
+7. A new pane opens titled **Edit Analysis**. For the following layers, complete these analysis settings. Click "OK" after completing each layer. Then click "Add Analysis" again to start the next layer. 
+<p align="center">
+  <img src="https://github.com/pjdohertygis/DeploymentOrderTool/assets/121051642/16abfff2-14b6-444f-af66-e51f908dc474" width="300">
+</p>
+
+A) **US&R Catalog (Fed, State, Local - work in progress)**
+* **Label:** US&R Resources (Fed, State, Local)
+* **Analysis Type:** Proximity
+* **Display Field:** Task Force Designation
+* **Sort features:** Distance
+* **Highlight results on map:** switched on
+
+B) **State Emergency Operations Center (HIFLD)**
+* **Label:** State EOC
+* **Analysis Type:** Proximity
+* **Display field:** name
+* **Sort features:** Distance
+
+C) **Local Emergency Operations Center (HIFLD)**
+* **Label:** Local EOC
+* **Display field:** NAME
+
+D) **Fire and Emergency Medical Service (EMS) Stations (HIFLD)**
+* **Label:** Fire and EMS
+* **Display field:** NAME
+
+E) **Hotels (Responder Lodging 2021)**
+* **Label:** Hotels (Responder Lodging 2021)
+* **Display field:** Hotel Name
+
+F) **Major Sport Venues (HIFLD)**
+* **Label:** Major Sport Venues
+* **Display field:** NAME
+
+G) **Convention Centers/Fairgrounds (HIFLD)**
+* **Label:** Convention/Fairgrounds (HIFLD)
+* **Display field:** NAME
+
+H) **1,000,000 or more**
+* **Label:** Airport (Large)
+* **Display field:** Name
+
+I) **100,000 - 999,999**
+* **Label:** Airport (Medium)
+* **Display field:** Name
+
+J) **Less than 100,000**
+* **Label:** Airport (Small)
+* **Display field:** Name
+
+When finished adding analysis settings for each layer, the result will look like the following screenshot:
+<p align="center">
+  <img src="https://github.com/pjdohertygis/DeploymentOrderTool/assets/121051642/a7d7b221-3e45-4a0f-b997-6387df54271f"</p>
+
+8. Scroll down to **Results**. Ensure that "Feature count" and "Approximate distance" are checked.
+
+<p align="center">
+  <img src="https://github.com/pjdohertygis/DeploymentOrderTool/assets/121051642/57fff39d-406f-497e-a537-496871637099" width="300">
+</p>
+
+9. Return to the Content tab of the Near Me widget pane. Under **General Settings**, you can add a custom message to the widget. For example:
+    
+<p align="center">
+  <img src="https://github.com/pjdohertygis/DeploymentOrderTool/assets/121051642/74f47360-1d7f-496e-a79b-0426df895f16"</p>
+
+10. Rename the widget. On the table of contents pane where the Near Me widget is selected on the left side of the screen, hover your mouse on the right side of the Near Me widget row. Click the 3 horizontal dots and select **Rename**. Change "Near Me" to "POA."
+
+<p align="center">
+  <img src="https://github.com/pjdohertygis/DeploymentOrderTool/assets/121051642/7666a770-d6e6-4db4-a5ca-cbecbc1a5abd"</p>
+
+
+
+
+
+
+## Analysis Widget (renamed "Route")
+
+**Purpose**: Route is an advanced and optional tool for users if they have more GIS experience and want more control over which layers to use. They can choose a different measurement type like Trucking Distance rather than Trucking Time. This analysis will use credits.
+
+1. Insert the Analysis widget.
+
+<p align="center">
+  <img src="https://github.com/pjdohertygis/DeploymentOrderTool/assets/121051642/e067e1aa-dbed-40db-a323-b4a6a8472d50"</p>
+
+
+<p align="center">
+  <img src="https://github.com/pjdohertygis/DeploymentOrderTool/assets/121051642/41343eaa-cf0b-4855-a16e-e0beb6d83993"</p>
+
+2. Rename the Analysis widget to "Route" by clicking the name at the top of the panel.
+
+<p align="center">
+  <img src="https://github.com/pjdohertygis/DeploymentOrderTool/assets/121051642/3f5852cb-fe36-4f94-aa48-ad4a0ce0714b"</p>
+
+3. On the Analysis panel, choose "Map" for **Select a Map widget**.
+
+4. Under **Add tools**, click "Spatial analysis tool." Expand "Use proximity." Select "Find Closest."
+
+<p align="center">
+  <img src="https://github.com/pjdohertygis/DeploymentOrderTool/assets/121051642/fab7c008-2d10-4563-816b-2912f1e35ac9"</p>
+
+5. On the Find Closest panel, turn on both functions: **Add result layers to map automatically** and **Allow export results.**
+
+<p align="center">
+  <img src="https://github.com/pjdohertygis/DeploymentOrderTool/assets/121051642/f20bfe0e-2c70-4612-84ea-7905a9a20c17"</p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 ## Share?
 
