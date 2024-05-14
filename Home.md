@@ -464,9 +464,23 @@ When finished adding analysis settings for each layer, the result will look like
 
 
 
+## Edit Widget
 
+**Purpose**: The Edit Widget allows the user to create and edit features, like adding Helibase, Incident Command Post, or Staging Area symbols to the map. This is an advanced tool. The SARCOP Incident Data layer has to be turned on by the user for this capability to be available.
 
+**Layers Used**: Logistics (SARCOP)
 
+1. Insert Edit widget to the map within the Experience.
+
+<p align="center">
+  <img src="https://github.com/pjdohertygis/DeploymentOrderTool/assets/121051642/3de798d1-0714-4ee9-90c7-97d72820b4aa"</p>
+
+2. Under the **Select a Map widget** dropdown, select "Map." Then click "+ New editable layer."
+
+<p align="center">
+  <img src="https://github.com/pjdohertygis/DeploymentOrderTool/assets/121051642/4a3cd513-5200-4f19-a145-0a0f9612a16c"</p>
+
+3. Choose "Logistics (SARCOP)" layer and leave the default settings.
 
 
 
