@@ -3,12 +3,6 @@ Welcome to the DeploymentOrderTool wiki!
 # Web Map Detailed Instructions
 Here is the web map item. Within this item you can see the feature layers added to the map. https://fema.maps.arcgis.com/home/item.html?id=3f0ef15c7ca647c1a43ec47927c6684b
 
-## USNG Feature Layer Display Configuration
-Add text here
-
-## USNG Table Configuration
-Add text here
-
 # Web App Detailed Instructions
 Here is the web mapping application item in builder mode. This is where you make changes to the configuration of the application. https://experience.arcgis.com/builder/?id=9c74a78957d24994af8536ce1015f197
 
@@ -481,12 +475,3 @@ When finished adding analysis settings for each layer, the result will look like
   <img src="https://github.com/pjdohertygis/DeploymentOrderTool/assets/121051642/4a3cd513-5200-4f19-a145-0a0f9612a16c"</p>
 
 3. Choose "Logistics (SARCOP)" layer and leave the default settings.
-
-
-
-
-
-## Edit?
-
-## Job-Aid (Windows)
-Add text here
