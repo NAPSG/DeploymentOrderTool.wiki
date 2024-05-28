@@ -20,7 +20,7 @@ Here is the web mapping application item in builder mode. This is where you make
 <p align="center">
   <img src="https://github.com/pjdohertygis/DeploymentOrderTool/assets/121051642/b90b7051-4937-41b7-8e83-eb81c6f33119"</p>
 
-3. Expand the Body of the Outline by pressing on the caret symbol so that it points down, expanding **Row 2**, **Sidecar**, and **Widget Controller**. The Sidecar is split into two sections. The First Sidecar section contains the **Web Map**, **Search Widget**, and **Coordinates Widget**. The Second Sidecar section contains the **Table**. Below the Sidecar in the Outline, Widget Controller is listed. The Widget Controller is a toolbar located on the right side of the screen containing **POA** (NearMe Widget), **Route** analysis, **Share**, and **Edit** functions.
+3. Expand the Body of the Outline by pressing on the caret symbol so that it points down, expanding **Row 2**, **Sidecar**, and **Widget Controller**. The Sidecar is split into two sections. The First Sidecar section contains the **Web Map**, **Search Widget**, and **Coordinates Widget**. The Second Sidecar section contains the **Table**. Below the Sidecar in the Outline, Widget Controller is listed. The Widget Controller is a toolbar located on the right side of the screen containing **Plan** (NearMe Widget), **Route** analysis, **Share**, and **Edit** functions.
 
 <p align="center">
   <img src="https://github.com/pjdohertygis/DeploymentOrderTool/assets/121051642/f2e50fdd-7818-4feb-9ead-e445482db241"</p>
@@ -292,7 +292,7 @@ At the bottom of the Action settings pane, change the **Zoom scale** to custom a
 
 
 
-## NearMe Widget (Renamed "POA")
+## NearMe Widget (Renamed "Plan")
 
 **Purpose**: Users can use the NearMe widget to find and analyze features within a specified distance of a defined location. For example, the user can click a point on the map and generate a list of hotels within 3 miles from the point.
 
@@ -398,7 +398,7 @@ When finished adding analysis settings for each layer, the result will look like
 <p align="center">
   <img src="https://github.com/pjdohertygis/DeploymentOrderTool/assets/121051642/74f47360-1d7f-496e-a79b-0426df895f16"</p>
 
-10. Rename the widget. On the table of contents pane where the Near Me widget is selected on the left side of the screen, hover your mouse on the right side of the Near Me widget row. Click the 3 horizontal dots and select **Rename**. Change "Near Me" to "POA."
+10. Rename the widget. On the table of contents pane where the Near Me widget is selected on the left side of the screen, hover your mouse on the right side of the Near Me widget row. Click the 3 horizontal dots and select **Rename**. Change "Near Me" to "Plan."
 
 <p align="center">
   <img src="https://github.com/pjdohertygis/DeploymentOrderTool/assets/121051642/7666a770-d6e6-4db4-a5ca-cbecbc1a5abd"</p>
